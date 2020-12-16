@@ -1,5 +1,3 @@
-import java.util.Arrays;
-
 public class BFSMain {
     public static void main(String[] args) {
         State initialState = IOParser.parseInput();

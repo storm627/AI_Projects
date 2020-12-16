@@ -49,12 +49,12 @@ public class BFSSolver implements GameSolver {
     }
 
     @Override
-    public int getCreatedNodes() {
+    public long getCreatedNodes() {
         return createdNodes;
     }
 
     @Override
-    public int getExpandedNodes() {
+    public long getExpandedNodes() {
         return expandedNodes;
     }
 }
